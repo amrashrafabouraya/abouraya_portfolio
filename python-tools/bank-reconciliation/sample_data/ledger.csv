@@ -1,0 +1,21 @@
+date,description,reference,amount
+2026-11-02,Customer receipt - Alpha Trading,INV-1041,12500.00
+2026-11-03,Supplier payment - Nile Packaging,PO-7781,-4200.00
+2026-11-05,Payroll November - team A,PAY-11-A,-7800.00
+2026-11-05,Payroll November - team B,PAY-11-B,-6300.00
+2026-11-05,Payroll November - team C,PAY-11-C,-4500.00
+2026-11-06,Office rent December,RENT-12,-3500.00
+2026-11-09,Customer receipt - Delta Foods,INV-1043,8750.00
+2026-11-10,Customer receipt - Orion Retail,INV-1044,5000.00
+2026-11-12,Supplier payment - Cairo Logistics,INV-552,-2150.00
+2026-11-13,VAT payment October,VAT-10,-6400.00
+2026-11-16,Customer receipt - Alpha Trading,INV-1045,9300.00
+2026-11-18,Supplier payment - Nile Packaging,PO-7802,-3900.00
+2026-11-20,Software subscription,SUB-11,-480.00
+2026-11-23,Customer receipt - Sigma Clinics,INV-1046,4100.00
+2026-11-23,Customer receipt - Sigma Clinics,INV-1047,2600.00
+2026-11-25,Supplier payment - Delta Print,INV-889,-1250.00
+2026-11-27,Insurance premium,INS-26,-950.00
+2026-11-28,Customer receipt - Beta Hotels,INV-1048,3300.00
+2026-11-29,Supplier payment - Cairo Logistics,INV-561,-2700.00
+2026-11-30,Supplier payment - Nile Packaging,PO-7810,-1800.00
