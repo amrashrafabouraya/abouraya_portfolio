@@ -1,8 +1,10 @@
 # Finance Portfolio · Amr Abouraya
 
-Excel models and Python tools for finance teams: cash forecasting, management reporting, budgeting, valuation and month-end automation.
+Free lite Excel templates and Python tools for small finance teams: cash forecasting, management reporting, budgeting, valuation and reconciliation.
 
-Everything here runs on **made-up, illustrative numbers**. No employer or client data is used.
+🌐 **Website, services and prices:** [amrashrafabouraya.github.io/abouraya_portfolio](https://amrashrafabouraya.github.io/abouraya_portfolio/)
+
+Everything here runs on **made-up, illustrative numbers**. No employer or client data is used. The templates are examples to learn from and adapt, not financial advice.
 
 ---
 
@@ -10,7 +12,7 @@ Everything here runs on **made-up, illustrative numbers**. No employer or client
 
 Five ready-to-use models, built to the same standard: inputs in blue on yellow cells, formulas in black, links in green, a cover sheet with instructions, and no hard-coded results.
 
-These are **lite versions** for portfolio use. The full versions include extra sheets (listed below).
+These are **lite versions** for portfolio use. They open in Excel and Google Sheets. Full versions, set up for your business, include the extra sheets listed below.
 
 | # | Template | What it does | Lite includes | Full version adds |
 |---|---|---|---|---|
@@ -56,6 +58,6 @@ More tools coming: duplicate invoice finder, weekly cash forecast builder, AI-dr
 
 ## About
 
-Finance professional in Cairo working in multinational group finance: record-to-report, cash forecasting, IFRS, audit and finance automation. FMVA®, ACCA in progress.
+I'm Amr Abouraya, a finance consultant in Cairo and an ACCA student with multi-entity IFRS experience. I build cash forecasts, management reports, budgets and valuation models in Excel and Google Sheets, and use Python and AI to automate the repetitive parts. FMVA®.
 
-See my [GitHub profile](https://github.com/amrashrafabouraya) for more.
+Services and contact: [my website](https://amrashrafabouraya.github.io/abouraya_portfolio/) · More on my [GitHub profile](https://github.com/amrashrafabouraya).

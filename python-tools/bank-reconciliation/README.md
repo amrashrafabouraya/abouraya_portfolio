@@ -59,7 +59,7 @@ Bank lines matched: 14/17  |  ledger lines matched: 17/20
 
 ## Your own data
 
-Export the bank statement and the cash-book from your system (Odoo, SAP, Excel…) as CSV files with these columns:
+Export the bank statement and the cash-book from your accounting system or Excel as CSV files with these columns:
 
 | Column | Format |
 |---|---|
