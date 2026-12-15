@@ -58,6 +58,6 @@ More tools coming: duplicate invoice finder, weekly cash forecast builder, AI-dr
 
 ## About
 
-I'm Amr Abouraya, a finance consultant in Cairo and an ACCA student with multi-entity IFRS experience. I build cash forecasts, management reports, budgets and valuation models in Excel and Google Sheets, and use Python and AI to automate the repetitive parts. FMVA®.
+I'm Amr Abouraya, a finance consultant in Cairo and an ACCA student with multi-entity IFRS experience. I build cash forecasts, management reports, budgets and valuation models in Excel and Google Sheets, and use Python and AI to automate the repetitive parts.
 
 Services and contact: [my website](https://amrashrafabouraya.github.io/abouraya_portfolio/) · More on my [GitHub profile](https://github.com/amrashrafabouraya).
