@@ -1,3 +1,5 @@
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/abourai-co-logo-dark.png"><img src="assets/abourai-co-logo.png" alt="Abourai &amp; Co." height="56"></picture></p>
+
 # Finance Portfolio · Amr Abouraya
 
 Free lite Excel templates and Python tools for small finance teams: cash forecasting, management reporting, budgeting, valuation and reconciliation.
