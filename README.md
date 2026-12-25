@@ -10,7 +10,7 @@ Everything here runs on **made-up, illustrative numbers**. No employer or client
 
 ## 📊 Excel model templates
 
-Five ready-to-use models, built to the same standard: inputs in blue on yellow cells, formulas in black, links in green, a cover sheet with instructions, and no hard-coded results.
+Nine ready-to-use models, built to the same standard: inputs in blue on yellow cells, formulas in black, links in green, a cover sheet with instructions, and no hard-coded results.
 
 These are **lite versions** for portfolio use. They open in Excel and Google Sheets. Full versions, set up for your business, include the extra sheets listed below.
 
@@ -21,6 +21,10 @@ These are **lite versions** for portfolio use. They open in Excel and Google She
 | 3 | [Annual Budget & Headcount](excel-templates/03_Annual_Budget_and_Headcount_LITE.xlsx) | Driver-based 12-month budget with a headcount plan | Drivers, Headcount, Budget | Actuals, Budget vs Actual |
 | 4 | [DCF Valuation](excel-templates/04_DCF_Valuation_LITE.xlsx) | 5-year discounted cash flow with WACC and terminal value | Inputs, DCF | Sensitivity, Summary |
 | 5 | [3-Statement Model](excel-templates/05_3-Statement_Financial_Model_LITE.xlsx) | Linked P&L, balance sheet and cash flow that balances every year | Inputs, P&L, Balance Sheet, Cash Flow | Ratios |
+| 6 | [Client & Project Profitability](excel-templates/06_Client_Profitability_Tracker_LITE.xlsx) | Margin, margin % and fee per hour by client once team time is costed | Settings, Team, Time log, Revenue, Profitability | Set up for your team and clients |
+| 7 | [Collections Desk: AR Aging](excel-templates/07_Collections_Desk_AR_Aging_LITE.xlsx) | Aging by customer, DSO and a ranked chase list with the next step | Settings, Invoices, Aging, Chase list | Monthly run as a service |
+| 8 | [Finance Health Check](excel-templates/08_Finance_Health_Check.xlsx) | 20 questions in 5 areas, a score per area and the suggested next step | Questions, Results, Settings | Live review on a call |
+| 9 | [E-invoice vs Ledger Reconciliation](excel-templates/09_E-invoice_vs_Ledger_Reconciliation.xlsx) | Matches ledger sales to the e-invoicing portal export and flags missing, rejected or mismatched invoices (Egypt VAT workpaper, not a tax return) | Settings, Ledger, Portal, Reconciliation, Summary | Monthly run as a service |
 
 ### Previews
 
