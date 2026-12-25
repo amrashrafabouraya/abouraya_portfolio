@@ -93,6 +93,8 @@ nav.main .btn{min-height:42px;padding:9px 18px;font-size:15px;color:var(--btn-fg
 .price .egp{font-size:14px;font-weight:600;color:var(--gold-text);margin-top:4px}
 .card ul{margin:0;padding-left:18px;font-size:14px;line-height:1.8}
 .card .btn{margin-top:auto;font-size:15px}
+@supports (grid-template-rows:subgrid){.grid4>.card{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:14px;align-content:start}.grid4>.card .tag{justify-self:start;align-self:start}.grid4>.card .btn{align-self:end}}
+
 .card.featured{background:var(--dark-band);color:var(--dark-fg);border-color:var(--dark-band);position:relative}
 .card.featured .for,.card.featured ul{color:var(--dark-muted)}
 .card.featured .tag{color:var(--dark-muted);border-color:rgba(255,255,255,.18)}
@@ -100,13 +102,6 @@ nav.main .btn{min-height:42px;padding:9px 18px;font-size:15px;color:var(--btn-fg
 .card.featured .egp{color:var(--dark-gold)}
 .card.featured .btn{background:var(--dark-fg);color:#1F1E1C}
 .badge{position:absolute;top:-12px;left:24px;font-size:12px;font-weight:700;background:var(--gold);color:#1F1E1C;padding:4px 12px;border-radius:999px}
-.addons{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-top:20px}
-.addon{border:1px solid var(--hairline);border-radius:16px;padding:24px 28px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
-.addon > div:first-child{flex:1 1 220px}
-.addon h3{font-size:20px;margin-bottom:6px}
-.addon p{font-size:14px;color:var(--ink-2)}
-.addon .price{border:0;padding:0;text-align:right}
-.addon .usd{font-size:24px}
 .note{margin-top:18px;font-size:13px;color:var(--muted)}
 .entry{border:1.5px solid var(--gold);border-radius:16px;padding:28px;margin-bottom:28px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;background:var(--canvas)}
 .entry > div:first-child{flex:1 1 380px}
@@ -330,30 +325,43 @@ footer.site .links{display:flex;gap:20px;flex-wrap:wrap}
         </ul>
         <a class="btn btn-primary" href="#contact" data-pkg="Monthly Bookkeeping">Ask for a quote</a>
       </article>
-    </div>
 
-    <div class="addons">
-      <div class="addon">
-        <div>
-          <h3>Finance Automation with AI</h3>
-          <p>Automate one recurring task, such as reconciliation matching, variance commentary or a report pack, with review steps you control.</p>
-        </div>
+      <article class="card">
+        <span class="tag">Project</span>
+        <h3>Finance Automation with AI</h3>
+        <p class="for">Automate one recurring task, with review steps you control. For example:</p>
         <div class="price"><div class="usd">$100</div><div class="egp">EGP 5,500 · per workflow</div></div>
-      </div>
-      <div class="addon">
-        <div>
-          <h3>Bank <span class="amp">&amp;</span> Transaction Reconciliation</h3>
-          <p>Statement exports you send are matched to your ledger export by reference, amount and date, with a reconciliation sheet and a short list of true exceptions to review. No bank logins needed.</p>
-        </div>
+        <ul>
+          <li>Reconciliation matching</li>
+          <li>Variance commentary</li>
+          <li>A monthly report pack</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact" data-pkg="Finance Automation with AI">Automate a task</a>
+      </article>
+      <article class="card">
+        <span class="tag">One-off</span>
+        <h3>Bank <span class="amp">&amp;</span> Transaction Reconciliation</h3>
+        <p class="for">Statement exports you send, matched to your ledger export. No bank logins needed.</p>
         <div class="price"><div class="usd">$50</div><div class="egp">EGP 2,750 · up to 500 lines</div></div>
-      </div>
-      <div class="addon">
-        <div>
-          <h3>Month-end Close Support</h3>
-          <p>A close checklist and reconciliation templates in Excel or Google Sheets, plus a review of your month-end files, so the books are ready on time every month.</p>
-        </div>
+        <ul>
+          <li>Matching by reference, amount and date</li>
+          <li>A reconciliation sheet</li>
+          <li>A short list of true exceptions to review</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact" data-pkg="Bank &amp; Transaction Reconciliation">Match my bank lines</a>
+      </article>
+      <article class="card">
+        <span class="tag">Retainer</span>
+        <h3>Month-end Close Support</h3>
+        <p class="for">So the books are ready on time every month.</p>
         <div class="price"><div class="usd">$120 <small>/ mo</small></div><div class="egp">EGP 6,500 / mo</div></div>
-      </div>
+        <ul>
+          <li>Close checklist</li>
+          <li>Reconciliation templates in Excel or Google Sheets</li>
+          <li>Review of your month-end files</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact" data-pkg="Month-end Close Support">Get close support</a>
+      </article>
     </div>
     <p class="note">EGP prices for Egypt-based businesses · USD for clients outside Egypt · 50% upfront, 50% on delivery for one-off projects.</p>
   </div>
